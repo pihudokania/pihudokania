@@ -1,0 +1,37 @@
+{
+  "name": "Your Name",
+  "username": "your-username",
+  "role": "Your Role",
+  "location": "Your City",
+  "tagline": "[Your one-line tagline]",
+  "intro": "[Two or three sentences in your own voice: who you are, what you build, and what this page shows.]",
+  "about": {
+    "Background": "[Where you started, and what brought you to software.]",
+    "Interests": "[Two or three things you are drawn to, in your own words.]",
+    "Direction": "[What you want to be able to build next.]"
+  },
+  "toolkit": {
+    "Languages": [["Language", ""], ["Language", ""], ["Language", ""]],
+    "Backend": [["Technology", ""], ["Technology", ""]],
+    "Databases": [["Database", ""], ["Database", ""]],
+    "Frontend": [["Technology", ""], ["Technology", ""], ["Technology", ""]],
+    "DevOps & Tools": [["Tool", ""], ["Tool", ""], ["Tool", ""]]
+  },
+  "projects": [
+    {"name": "ShareX", "kind": "[Category]", "summary": "[Describe ShareX in one or two sentences: what it does and what you built.]", "stack": ["[Technology]", "[Technology]"], "repo": "https://github.com/your-username/sharex", "demo": ""},
+    {"name": "Spotify Clone", "kind": "[Category]", "summary": "[Describe Spotify Clone in one or two sentences: what it does and what you built.]", "stack": ["[Technology]", "[Technology]"], "repo": "https://github.com/your-username/spotify-clone", "demo": ""},
+    {"name": "Kairos", "kind": "[Category]", "summary": "[Describe Kairos in one or two sentences: what it does and what you built.]", "stack": ["[Technology]", "[Technology]"], "repo": "https://github.com/your-username/kairos", "demo": ""}
+  ],
+  "exploring": [
+    ["[Topic one]", "[Why it has your attention]"],
+    ["[Topic two]", "[What you are trying with it]"],
+    ["[Topic three]", "[What you hope to understand]"]
+  ],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/your-handle",
+    "GitHub": "https://github.com/your-username",
+    "Email": "mailto:you@example.com",
+    "Website": ""
+  },
+  "closing": "Made with care. Always in progress."
+}
