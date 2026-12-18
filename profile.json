@@ -1,37 +1,92 @@
+
 {
-  "name": "Your Name",
-  "username": "your-username",
-  "role": "Your Role",
-  "location": "Your City",
-  "tagline": "[Your one-line tagline]",
-  "intro": "[Two or three sentences in your own voice: who you are, what you build, and what this page shows.]",
+  "name": "Pihu Dokania",
+  "username": "pihudokania",
+  "role": "Computer Science Student | Aspiring Software Developer",
+  "location": "Jamshedpur, India",
+  "tagline": "Building thoughtful software, one considered detail at a time.",
+  "intro": "I'm a Computer Science student interested in web development, backend systems, and creating thoughtful digital experiences. I enjoy turning ideas into functional projects, experimenting with technologies, and continuously improving my problem-solving skills.",
   "about": {
-    "Background": "[Where you started, and what brought you to software.]",
-    "Interests": "[Two or three things you are drawn to, in your own words.]",
-    "Direction": "[What you want to be able to build next.]"
+    "Background": "My journey started with programming fundamentals and gradually grew into exploring data structures, algorithms, and web development. Working on projects and hackathons has helped me understand how ideas turn into real applications.",
+    "Interests": "Full-stack development, backend engineering, UI/UX, problem-solving, and building practical applications.",
+    "Direction": "Currently focused on strengthening my software engineering fundamentals, becoming more confident with full-stack development, and building useful products with thoughtful design and reliable functionality."
   },
   "toolkit": {
-    "Languages": [["Language", ""], ["Language", ""], ["Language", ""]],
-    "Backend": [["Technology", ""], ["Technology", ""]],
-    "Databases": [["Database", ""], ["Database", ""]],
-    "Frontend": [["Technology", ""], ["Technology", ""], ["Technology", ""]],
-    "DevOps & Tools": [["Tool", ""], ["Tool", ""], ["Tool", ""]]
+    "Languages": [
+      ["TypeScript", ""],
+      ["JavaScript", ""],
+      ["Python", ""],
+      ["C", ""],
+      ["C++", ""]
+    ],
+    "Backend": [
+      ["Node.js", ""],
+      ["Express.js", ""],
+      ["Socket.io", ""],
+      ["JWT", ""],
+      ["Zod", ""],
+      ["REST APIs", ""]
+    ],
+    "Databases": [
+      ["MongoDB", ""],
+      ["Redis", ""],
+      ["PostgreSQL", ""],
+      ["MySQL", ""],
+      ["Supabase", ""]
+    ],
+    "Frontend": [
+      ["React", ""],
+      ["Next.js", ""],
+      ["Tailwind CSS", ""],
+      ["HTML5", ""],
+      ["CSS3", ""]
+    ],
+    "DevOps & Tools": [
+      ["Git", ""],
+      ["GitHub", ""],
+      ["Linux", ""],
+      ["Docker", ""],
+      ["Postman", ""],
+      ["Vercel", ""]
+    ]
   },
   "projects": [
-    {"name": "ShareX", "kind": "[Category]", "summary": "[Describe ShareX in one or two sentences: what it does and what you built.]", "stack": ["[Technology]", "[Technology]"], "repo": "https://github.com/your-username/sharex", "demo": ""},
-    {"name": "Spotify Clone", "kind": "[Category]", "summary": "[Describe Spotify Clone in one or two sentences: what it does and what you built.]", "stack": ["[Technology]", "[Technology]"], "repo": "https://github.com/your-username/spotify-clone", "demo": ""},
-    {"name": "Kairos", "kind": "[Category]", "summary": "[Describe Kairos in one or two sentences: what it does and what you built.]", "stack": ["[Technology]", "[Technology]"], "repo": "https://github.com/your-username/kairos", "demo": ""}
+    {
+      "name": "ShareX",
+      "category": "Hackathon Project",
+      "description": "A collaborative hackathon project where I contributed to the authentication page, Explore section, and Badges section. I also worked on UI/UX improvements and bug fixes, helping shape the overall user experience.",
+      "repository": "https://github.com/aryansinha1908/CodeConquerorHackathon",
+      "demo": "",
+      "technologies": []
+    },
+    {
+      "name": "Spotify Clone",
+      "category": "Web Development",
+      "description": "[Add a short description of the features and functionality you built.]",
+      "repository": "https://github.com/pihudokania/spotify-clone",
+      "demo": "",
+      "technologies": []
+    },
+    {
+      "name": "Kairos",
+      "category": "Personal Project",
+      "description": "[Add what Kairos does and the problem it aims to solve.]",
+      "repository": "https://github.com/pihudokania/Kairos",
+      "demo": "",
+      "technologies": []
+    }
   ],
   "exploring": [
-    ["[Topic one]", "[Why it has your attention]"],
-    ["[Topic two]", "[What you are trying with it]"],
-    ["[Topic three]", "[What you hope to understand]"]
+    "Strengthening problem-solving skills through Data Structures and Algorithms.",
+    "Exploring full-stack development and understanding how frontend and backend systems work together.",
+    "Learning more about backend engineering, APIs, authentication, databases, and caching.",
+    "Building projects that combine functionality with thoughtful UI/UX."
   ],
   "links": {
-    "LinkedIn": "https://www.linkedin.com/in/your-handle",
-    "GitHub": "https://github.com/your-username",
-    "Email": "mailto:you@example.com",
+    "LinkedIn": "https://www.linkedin.com/in/pihu-dokania-3399b1381/",
+    "GitHub": "https://github.com/pihudokania",
+    "Email": "pihuhhh19@gmail.com",
     "Website": ""
   },
-  "closing": "Made with care. Always in progress."
+  "closing": "Always learning. Always building. Always evolving."
 }
