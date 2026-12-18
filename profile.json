@@ -6,11 +6,13 @@
   "location": "Jamshedpur, India",
   "tagline": "Building thoughtful software, one considered detail at a time.",
   "intro": "I'm a Computer Science student interested in web development, backend systems, and creating thoughtful digital experiences. I enjoy turning ideas into functional projects, experimenting with technologies, and continuously improving my problem-solving skills.",
+
   "about": {
     "Background": "My journey started with programming fundamentals and gradually grew into exploring data structures, algorithms, and web development. Working on projects and hackathons has helped me understand how ideas turn into real applications.",
     "Interests": "Full-stack development, backend engineering, UI/UX, problem-solving, and building practical applications.",
     "Direction": "Currently focused on strengthening my software engineering fundamentals, becoming more confident with full-stack development, and building useful products with thoughtful design and reliable functionality."
   },
+
   "toolkit": {
     "Languages": [
       ["TypeScript", "typescript"],
@@ -39,7 +41,7 @@
       ["Next.js", "nextdotjs"],
       ["Tailwind CSS", "tailwindcss"],
       ["HTML5", "html5"],
-      ["CSS3", "css3"]
+      ["CSS3", ""]
     ],
     "DevOps & Tools": [
       ["Git", "git"],
@@ -50,56 +52,72 @@
       ["Vercel", "vercel"]
     ]
   },
+
   "projects": [
     {
       "name": "ShareX",
       "kind": "Hackathon Project",
-      "description": "A collaborative hackathon project built with React, Node.js, Express.js, and MongoDB. I developed the authentication page, Explore section, and Badges section, while also contributing to UI/UX improvements and bug fixes.",
-      "repository": "https://github.com/aryansinha1908/CodeConquerorHackathon",
+      "summary": "A collaborative hackathon project built with React, Node.js, Express.js, and MongoDB. I developed the authentication page, Explore section, and Badges section, while also contributing to UI/UX improvements and bug fixes.",
+      "repo": "https://github.com/aryansinha1908/CodeConquerorHackathon",
       "demo": "https://sharex-alpha.vercel.app/",
-      "technologies": [
-        ["React", "react"],
-        ["Node.js", "nodedotjs"],
-        ["Express.js", "express"],
-        ["MongoDB", "mongodb"]
+      "stack": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
       ]
     },
     {
       "name": "Spotify Clone",
       "kind": "Web Development",
-      "description": "A fully functioning Spotify clone built with HTML, CSS, and JavaScript, recreating the core music-streaming experience through an interactive web interface.",
-      "repository": "https://github.com/pihudokania/spotify-clone",
+      "summary": "A fully functioning Spotify clone built using HTML, CSS, and JavaScript, recreating the core music-streaming experience through an interactive web interface.",
+      "repo": "https://github.com/pihudokania/spotify-clone",
       "demo": "https://spotify-clone-api-hpqe.onrender.com/",
-      "technologies": [
-        ["HTML5", "html5"],
-        ["CSS3", "css3"],
-        ["JavaScript", "javascript"]
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
       ]
     },
     {
       "name": "Kairos",
       "kind": "Personal Project",
-      "description": "An AI-focused productivity application designed to help users improve the way they organize and approach their work. Built with HTML, CSS, and JavaScript, it explores combining productivity tools with AI-driven experiences.",
-      "repository": "https://github.com/pihudokania/Kairos",
+      "summary": "An AI-powered productivity application designed to help users organize their work and improve productivity through intelligent experiences. Built using HTML, CSS, and JavaScript.",
+      "repo": "https://github.com/pihudokania/Kairos",
       "demo": "",
-      "technologies": [
-        ["HTML5", "html5"],
-        ["CSS3", "css3"],
-        ["JavaScript", "javascript"]
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
       ]
     }
   ],
+
   "exploring": [
-    "Strengthening problem-solving skills through Data Structures and Algorithms.",
-    "Exploring full-stack development and understanding how frontend and backend systems work together.",
-    "Learning more about backend engineering, APIs, authentication, databases, and caching.",
-    "Building projects that combine functionality with thoughtful UI/UX."
+    [
+      "Data Structures & Algorithms",
+      "Strengthening problem-solving skills and developing a deeper understanding of algorithms."
+    ],
+    [
+      "Full-Stack Development",
+      "Exploring how frontend and backend systems work together to build complete applications."
+    ],
+    [
+      "Backend Engineering",
+      "Learning more about APIs, authentication, databases, caching, and server-side development."
+    ],
+    [
+      "Creative Development",
+      "Building projects that combine practical functionality with thoughtful UI/UX."
+    ]
   ],
+
   "links": {
     "LinkedIn": "https://www.linkedin.com/in/pihu-dokania-3399b1381/",
     "GitHub": "https://github.com/pihudokania",
     "Email": "pihuhhh19@gmail.com",
     "Website": ""
   },
+
   "closing": "Always learning. Always building. Always evolving."
 }
