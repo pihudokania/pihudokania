@@ -13,67 +13,80 @@
   },
   "toolkit": {
     "Languages": [
-      ["TypeScript", ""],
-      ["JavaScript", ""],
-      ["Python", ""],
-      ["C", ""],
-      ["C++", ""]
+      ["TypeScript", "typescript"],
+      ["JavaScript", "javascript"],
+      ["Python", "python"],
+      ["C", "c"],
+      ["C++", "cplusplus"]
     ],
     "Backend": [
-      ["Node.js", ""],
-      ["Express.js", ""],
-      ["Socket.io", ""],
-      ["JWT", ""],
-      ["Zod", ""],
+      ["Node.js", "nodedotjs"],
+      ["Express.js", "express"],
+      ["Socket.io", "socketdotio"],
+      ["JWT", "jsonwebtokens"],
+      ["Zod", "zod"],
       ["REST APIs", ""]
     ],
     "Databases": [
-      ["MongoDB", ""],
-      ["Redis", ""],
-      ["PostgreSQL", ""],
-      ["MySQL", ""],
-      ["Supabase", ""]
+      ["MongoDB", "mongodb"],
+      ["Redis", "redis"],
+      ["PostgreSQL", "postgresql"],
+      ["MySQL", "mysql"],
+      ["Supabase", "supabase"]
     ],
     "Frontend": [
-      ["React", ""],
-      ["Next.js", ""],
-      ["Tailwind CSS", ""],
-      ["HTML5", ""],
-      ["CSS3", ""]
+      ["React", "react"],
+      ["Next.js", "nextdotjs"],
+      ["Tailwind CSS", "tailwindcss"],
+      ["HTML5", "html5"],
+      ["CSS3", "css3"]
     ],
     "DevOps & Tools": [
-      ["Git", ""],
-      ["GitHub", ""],
-      ["Linux", ""],
-      ["Docker", ""],
-      ["Postman", ""],
-      ["Vercel", ""]
+      ["Git", "git"],
+      ["GitHub", "github"],
+      ["Linux", "linux"],
+      ["Docker", "docker"],
+      ["Postman", "postman"],
+      ["Vercel", "vercel"]
     ]
   },
   "projects": [
     {
       "name": "ShareX",
-      "category": "Hackathon Project",
-      "description": "A collaborative hackathon project where I contributed to the authentication page, Explore section, and Badges section. I also worked on UI/UX improvements and bug fixes, helping shape the overall user experience.",
+      "kind": "Hackathon Project",
+      "description": "A collaborative hackathon project built with React, Node.js, Express.js, and MongoDB. I developed the authentication page, Explore section, and Badges section, while also contributing to UI/UX improvements and bug fixes.",
       "repository": "https://github.com/aryansinha1908/CodeConquerorHackathon",
-      "demo": "",
-      "technologies": []
+      "demo": "https://sharex-alpha.vercel.app/",
+      "technologies": [
+        ["React", "react"],
+        ["Node.js", "nodedotjs"],
+        ["Express.js", "express"],
+        ["MongoDB", "mongodb"]
+      ]
     },
     {
       "name": "Spotify Clone",
-      "category": "Web Development",
-      "description": "[Add a short description of the features and functionality you built.]",
+      "kind": "Web Development",
+      "description": "A fully functioning Spotify clone built with HTML, CSS, and JavaScript, recreating the core music-streaming experience through an interactive web interface.",
       "repository": "https://github.com/pihudokania/spotify-clone",
-      "demo": "",
-      "technologies": []
+      "demo": "https://spotify-clone-api-hpqe.onrender.com/",
+      "technologies": [
+        ["HTML5", "html5"],
+        ["CSS3", "css3"],
+        ["JavaScript", "javascript"]
+      ]
     },
     {
       "name": "Kairos",
-      "category": "Personal Project",
-      "description": "[Add what Kairos does and the problem it aims to solve.]",
+      "kind": "Personal Project",
+      "description": "An AI-focused productivity application designed to help users improve the way they organize and approach their work. Built with HTML, CSS, and JavaScript, it explores combining productivity tools with AI-driven experiences.",
       "repository": "https://github.com/pihudokania/Kairos",
       "demo": "",
-      "technologies": []
+      "technologies": [
+        ["HTML5", "html5"],
+        ["CSS3", "css3"],
+        ["JavaScript", "javascript"]
+      ]
     }
   ],
   "exploring": [
